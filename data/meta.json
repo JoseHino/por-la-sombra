@@ -3,8 +3,8 @@
  "lat0": 36.52,
  "kx": 89568.02277486437,
  "ky": 110968.64322726343,
- "generado": "2026-11-05",
- "fecha_osm": "2026-11-03T21:24:23Z",
+ "generado": "2026-12-05",
+ "fecha_osm": "2026-12-04T21:21:30Z",
  "bbox": [
   -5.0146669,
   36.4600069,
@@ -23,23 +23,23 @@
  },
  "totales": {
   "red": {
-   "cruces": 15336,
-   "tramos": 20511,
-   "km": 1457,
-   "km_calzada_con_aceras": 793
+   "cruces": 15343,
+   "tramos": 20519,
+   "km": 1455,
+   "km_calzada_con_aceras": 789
   },
   "edificios": {
    "cuerpos": 88030,
    "plantas_max": 21
   },
   "vegetacion": {
-   "arboles": 2587,
+   "arboles": 2684,
    "arboles_hileras": 841,
-   "masas": 195
+   "masas": 210
   },
   "buscador": {
-   "calles": 1722,
-   "lugares": 2149
+   "calles": 1723,
+   "lugares": 2152
   }
  }
 }
